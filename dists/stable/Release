@@ -5,19 +5,19 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: norc-cli and norc-desktop apt repository
-Date: Wed, 02 Dec 2026 17:49:49 UTC
+Date: Thu, 03 Dec 2026 20:58:15 UTC
 MD5Sum:
- 709ea5362335bc220919651354a1b543 590 main/binary-amd64/Packages
- 62ec29535bc3f41e6e139d83e59ef089 437 main/binary-amd64/Packages.gz
- 8ea1078bc077b29bb9465cec23d9c3b5 590 main/binary-arm64/Packages
- b9124fc1643b2769b898cfbf60ab3a17 436 main/binary-arm64/Packages.gz
+ 8a4fee350ceb0d371134988475fda530 590 main/binary-amd64/Packages
+ fac3ffab4951ed41530ebd6571db845f 435 main/binary-amd64/Packages.gz
+ 1655efc13d8f7d8e922a5578988bbac1 590 main/binary-arm64/Packages
+ 7fae042c424568820730b5d3af6f098f 438 main/binary-arm64/Packages.gz
 SHA1:
- f6b91ecaf3a0529bfbcc8276024bfe9f5f78acb9 590 main/binary-amd64/Packages
- c9539c3b191bb0d0c991a5938230f2bf73ecf92d 437 main/binary-amd64/Packages.gz
- b99a69e5e6cbff5d4936bbcab0f99741e0556791 590 main/binary-arm64/Packages
- 4b8f80aff575f96a95354122012524acb9315c62 436 main/binary-arm64/Packages.gz
+ 6474fd994af1b28118641e2e0b270ddc33d77491 590 main/binary-amd64/Packages
+ e79928662845ab5bb2409ebb9c08d5d0d5983f8f 435 main/binary-amd64/Packages.gz
+ 120b0ecdb4673c5fbdb12b777a3693d3955ee54e 590 main/binary-arm64/Packages
+ 06c5424731bdc81868698a14f35f37b3cba0d6f5 438 main/binary-arm64/Packages.gz
 SHA256:
- 41cb23ef3773f6043e835adc2716a1babf0724d848d6158de58d6a7e3197cc4e 590 main/binary-amd64/Packages
- 832c56e694088fbb65294c5b7de1ce910eab7265d948c4dd825d52dbcfa57571 437 main/binary-amd64/Packages.gz
- 5f44b22f2117d6588a378ae2bd408e4473766e111cfd6fba1708bde7a4a0d96e 590 main/binary-arm64/Packages
- 90a8aa90098e089479548cf2ec25e4a0819c174a2f2dda88ff3d80b47adbb47c 436 main/binary-arm64/Packages.gz
+ 365cdbf84b541015d0798ff192fc990efa5d266c420a159f6e7f259a6be976a1 590 main/binary-amd64/Packages
+ b42ea8a64dfbedf195a813f357312e3fc9c42fe04bebd2a6cf02e0b94b1d7b5f 435 main/binary-amd64/Packages.gz
+ 79ccf51ea266b3a76693b59d44f97d8028c0fdb4a8c73fb9486ed6a480dd75ed 590 main/binary-arm64/Packages
+ 28a4edff6b1a6c5601cff3d5811bd3118d2a6cca48debb6ab60fb042b9ed9a3a 438 main/binary-arm64/Packages.gz
