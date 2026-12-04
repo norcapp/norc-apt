@@ -8,36 +8,36 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: norc-cli and norc-desktop apt repository
-Date: Thu, 03 Dec 2026 20:58:15 UTC
+Date: Fri, 04 Dec 2026 01:14:44 UTC
 MD5Sum:
- 8a4fee350ceb0d371134988475fda530 590 main/binary-amd64/Packages
- fac3ffab4951ed41530ebd6571db845f 435 main/binary-amd64/Packages.gz
- 1655efc13d8f7d8e922a5578988bbac1 590 main/binary-arm64/Packages
- 7fae042c424568820730b5d3af6f098f 438 main/binary-arm64/Packages.gz
+ 633f51565fd86cbe1035f8cba118d225 590 main/binary-amd64/Packages
+ 3f0bc1ba20bc2f20a05dfc11bf9be34c 437 main/binary-amd64/Packages.gz
+ 83c3ff8c824d9b3005fd8da4ccaa1d8b 590 main/binary-arm64/Packages
+ 346452e9882fb6978424eed73b1279a8 436 main/binary-arm64/Packages.gz
 SHA1:
- 6474fd994af1b28118641e2e0b270ddc33d77491 590 main/binary-amd64/Packages
- e79928662845ab5bb2409ebb9c08d5d0d5983f8f 435 main/binary-amd64/Packages.gz
- 120b0ecdb4673c5fbdb12b777a3693d3955ee54e 590 main/binary-arm64/Packages
- 06c5424731bdc81868698a14f35f37b3cba0d6f5 438 main/binary-arm64/Packages.gz
+ 2abc9d7ac2fbf18b9242bfeaa8912b4c0e96be6e 590 main/binary-amd64/Packages
+ c15ae35c42b8679a7b04270938c587edc5ebad56 437 main/binary-amd64/Packages.gz
+ 603233a8aa25cd52da7f499c58b199a65611792b 590 main/binary-arm64/Packages
+ 962d4a271e30b454cd3c485e89f67fa9ba6d6518 436 main/binary-arm64/Packages.gz
 SHA256:
- 365cdbf84b541015d0798ff192fc990efa5d266c420a159f6e7f259a6be976a1 590 main/binary-amd64/Packages
- b42ea8a64dfbedf195a813f357312e3fc9c42fe04bebd2a6cf02e0b94b1d7b5f 435 main/binary-amd64/Packages.gz
- 79ccf51ea266b3a76693b59d44f97d8028c0fdb4a8c73fb9486ed6a480dd75ed 590 main/binary-arm64/Packages
- 28a4edff6b1a6c5601cff3d5811bd3118d2a6cca48debb6ab60fb042b9ed9a3a 438 main/binary-arm64/Packages.gz
+ 15679e1bf9cb7911e4beb8322d8b607898cf152a3b2bf676199d101e9ee9145f 590 main/binary-amd64/Packages
+ ac1b47757fd5472a44fcfa8b682c768e718e8c34e7f5f769f389a8659aaf3d5e 437 main/binary-amd64/Packages.gz
+ a81580a823a6723af64a4f9128c523f235c612fdbb34391adac391dd4551e1a8 590 main/binary-arm64/Packages
+ 7c24e195b8351bca6b7f24356f7fdd405c88155c14bd650192f1f072fe698547 436 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAEBCAA5FiEE/HPN000++xjfjPyYds0gNvGfbccFAmsR1+cbFIAAAAAABAAO
-bWFudTIsMi41KzEuMTIsMCwzAAoJEHbNIDbxn23HT68P/0v7lqXBbl94XUf/rNCm
-jt8AcJF+IQNq9lXRENIdZU8vKfltuTEpIXdrHtNjDniDpLRKjFr7HWEwpEfZYt07
-5yUPZjEHJzvQB/X9IKNXQ5ObNSjriTFqepu6TpxMmiEbvitFw2skdjT6zIn4kfjP
-hNhDxH0fk7HCXLdjWluHkFvN1Yjd3uduO0nwuwAxp5irIEBvp44mtqt40xBTVDGO
-dnt1BzfnJ6gj+d+YbouYKssqoKZJxY8EPOIlkmS4HMWUnLjwQdfEFlYY7a2/9HLD
-wia2uqofbCbQDmYodvlqnDbph/1xfboCb7cGU6EH5peAL33knVFFlgqrGzs1nUUW
-wM1Mc/sDQPOiP6QmCS+RAM6ujARIo0ejqAYtlQm+d9AfVkARWm7OguR51F4KNWwP
-XFEe8F32Ka6ZgXd9pgArClX5vNrtz7DGACBLVKmj8IZY8vCduZYs/53lGNPNtP5k
-6LFh118AukZVpM0BtxiJL8Nvo6BKJBYSB+4hgy3z+rRWSaJQI6rUY+bWbU/NUgr9
-EsTLFn16uf0INZexb5lGQR3es/DS5Fg8osLLRwy2uvTRBQHNyzU8q1F2sWApaBu5
-QX9VlK9hc6a21m5xzZ/nrvP42+ldqUDwH3KolK4l29huMW0Ben6Tb9/mgWchYWzc
-DkJcHaNpv+prPNUMigAU9XsN
-=f45K
+iQJPBAEBCAA5FiEE/HPN000++xjfjPyYds0gNvGfbccFAmsSFAQbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEHbNIDbxn23HdhMP/Az1vz2aHJXze9kjXTC1
++ZIGskaUcVALj0JGe5SM2bG730xEEhf56rbZmgN6CmxmvK3DnAQDloEoQ6ZGM+3D
+7OkalFq05PU0Xadmaqa/pQIxwA1InRyvsClk2wQ+0bxB7yb57IrPkRWTsncPdg0S
+Ei37XyEDuTc3qc7xlFf8vHgzQbdE76c58+oaCEBYfo+TcDRLsRZ5r3AcSI2F367g
+ozQwwy0B9bp2Gynw45Rij90CAbxE4tLSLQFTBIqmmc+XNdVvdJCG9/hOX0Fo12An
+9msnmEtg5/h9T0omNF+xCLdjh8VlLS96pva1GwmYjaEg5Z6KiqMkCkzLLu/zdBGS
+qhgvXOfO0iy3re9WmcuSqbu4VpSFtAsJqkwJ0eMxcPAaN7A6NZbd+UZatTlW+aDy
+76ZhUVRfPKOLdvQHS6ioZcpbW7oZoJA96f51gmP7/fU6sjfiEexRh8NykgLyz3/A
+vcTyoUdSgfIBfYRR2vvtsmuZmMSWr6HegnQVolgSRzImFAV1U7jdneuOldHlDBOX
+BVhoiUT/4kTHTaoQK/PvSzL0EvIKyjbIpqkeIS3yZvPXci4h9oxQGobCwiPpkyjd
+3JHoyCzPggBFj11C/PWERp/Nzq0LHmBlDlo4Yka/3PQwbT/dGciWTrnWaYwm0z5z
+S6RM1ImUzfyozAJm2AzVszw4
+=EYWJ
 -----END PGP SIGNATURE-----
