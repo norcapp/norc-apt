@@ -1,12 +1,12 @@
 Package: norc-cli
-Version: 0.4.4
+Version: 0.5.0
 Architecture: amd64
 Maintainer: norc <support@norc.app>
-Filename: pool/main/norc-cli_0.4.4_amd64.deb
-Size: 20469348
-MD5sum: 3bb28efe8e1d4398173651146dca6da2
-SHA1: a0e4efe7197d94d1304d3cdf684e70518768493e
-SHA256: f9942998ca92f2459d364803e4b8a9a1c8156b6318ac236c2e1edb9dbdaa7085
+Filename: pool/main/norc-cli_0.5.0_amd64.deb
+Size: 20479956
+MD5sum: cb3ee0c296181b099c448bff00efa9ac
+SHA1: cbe61342c5744fb17b44af65e1eb58942c4c4723
+SHA256: 9bd4afa05ebc682ac733c0d3389850771c74d4f17b9f9b4885a301bcde882c84
 Section: utils
 Priority: optional
 Homepage: https://norc.app/cli
